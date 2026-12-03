@@ -35,4 +35,5 @@ body{
 }
 .card button:hover{
     background-color: blanchedalmond;
+    cursor: pointer;
 }
